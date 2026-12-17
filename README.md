@@ -43,6 +43,10 @@ at a slant after you reseat the earbuds.
 
 ## How it works
 
+<p align="center">
+  <img src="docs/how-it-works.gif" alt="How sonymouse works: Sony WF-1000XM5 HID head-tracking rotation vectors drive macOS cursor movement, dwell clicking, and the 3D parallax view" width="860" />
+</p>
+
 The earbuds appear as a HID sensor device (usage page `0x20`, usage `0xE1`).
 
 | Report | Content |
